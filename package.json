@@ -1,0 +1,14 @@
+{
+  "name": "taller-final",
+  "version": "1.0.0",
+  "description": "Taller de pruebas unitarias con Jest",
+  "main": "src/calculadora.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "Luis Eduardo Niño Camacho",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
